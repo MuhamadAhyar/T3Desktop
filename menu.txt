@@ -1,0 +1,6 @@
+Nasi Padang;25000.0;Makanan
+Ayam Geprek;20000.0;Makanan
+Es Teh;8000.0;Minuman
+Jus Alpukat;15000.0;Minuman
+Bakso;20000.0;Makanan
+Es Jeruk;10000.0;Minuman
